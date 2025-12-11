@@ -1,0 +1,64 @@
+/* src/components/RecommendationCard.css */
+.recommendation-card {
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.allah-name h3 {
+  font-size: 2rem;
+  color: #4a7;
+  margin-bottom: 0.5rem;
+}
+
+.transliteration {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.explanation h4,
+.hadith-section h4 {
+  font-size: 1.2rem;
+  color: #333;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.hadith-text {
+  font-style: italic;
+  color: #555;
+  transition: opacity 0.3s ease;
+}
+
+.hadith-source {
+  font-size: 0.9rem;
+  color: #888;
+  margin-top: 0.5rem;
+}
+
+.audio-controls {
+  margin: 1rem 0;
+}
+
+.play-btn {
+  background: var(--gradient-primary);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 0.5rem 1.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.play-btn:hover {
+  opacity: 0.9;
+}
